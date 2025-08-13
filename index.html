@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pakistan Zindabad — Animated Greeting Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fireworks Canvas -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <div class="frame" id="cardRoot">
+    <main class="card" role="main">
+
+      <!-- HERO -->
+      <header class="hero">
+        <div>
+          <h1>Happy Independence Day — 14<sup>th</sup> August</h1>
+          <p>From the snow-kissed peaks of the north to the shores of Karachi — may Pakistan always shine in unity, faith, and discipline.</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="celebrateBtn">🎆 Celebrate</button>
+            <button class="btn btn-ghost" id="toggleFireBtn">✨ Auto Fireworks: <span id="autoState">On</span></button>
+          </div>
+          <span class="ribbon">Pakistan Zindabad!</span>
+        </div>
+
+        <!-- Waving Flag -->
+        <div class="flag-wrap">
+          <div class="flag">
+            <svg viewBox="0 0 100 75" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(40,12)">
+                <path fill="#ffffff" d="M25,25a20,20 0 1,1 0,0m0-15a15,15 0 1,0 0,30a15,15 0 1,1 0,-30z"/>
+                <g transform="translate(27,17) rotate(18)">
+                  <polygon fill="#ffffff" points="0,-7 1.8,-2 7,-2 2.6,0.8 4.2,6 0,2.8 -4.2,6 -2.6,0.8 -7,-2 -1.8,-2"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- CULTURE & HERITAGE -->
+      <section class="strip">
+        <div>
+          <div class="badge">🇵🇰 Our Heritage</div>
+          <h2>Roots That Make Us</h2>
+          <p>Languages that sing, flavors that glow, hospitality that hugs — Pakistan is a tapestry of diverse cultures woven into one flag.</p>
+          <div class="list">
+            <div class="chip">Truck Art 🎨 — color that dances on roads</div>
+            <div class="chip">Classical Qawwali 🎼 — soul of gatherings</div>
+            <div class="chip">Hand-woven Khaddar 🧵 — craft & comfort</div>
+            <div class="chip">Mountains & Deserts 🏔️🏜️ — nature’s contrasts</div>
+          </div>
+        </div>
+        <div>
+          <div class="badge">🏛️ Landmarks</div>
+          <div class="list">
+            <div class="chip">Minar-e-Pakistan — Lahore</div>
+            <div class="chip">Faisal Mosque — Islamabad</div>
+            <div class="chip">Mazar-e-Quaid — Karachi</div>
+            <div class="chip">Baltit Fort — Hunza</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SILHOUETTE -->
+      <div class="silhouette">
+        <svg viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+          <g class="cloud">
+            <ellipse cx="100" cy="40" rx="70" ry="26" fill="#bfeee0"/>
+            <ellipse cx="160" cy="42" rx="50" ry="20" fill="#c6f1e4"/>
+            <ellipse cx="210" cy="40" rx="70" ry="26" fill="#bfeee0"/>
+          </g>
+          <g class="cloud">
+            <ellipse cx="700" cy="34" rx="60" ry="22" fill="#c6f1e4"/>
+            <ellipse cx="760" cy="36" rx="40" ry="18" fill="#bfeee0"/>
+          </g>
+          <rect x="0" y="150" width="1200" height="60" fill="#c8f6e8" />
+          <g transform="translate(200,60)">
+            <rect x="54" y="90" width="12" height="60" fill="#97dec9"/>
+            <polygon points="60,0 70,90 50,90" fill="#97dec9"/>
+            <ellipse cx="60" cy="153" rx="36" ry="12" fill="#97dec9"/>
+          </g>
+          <g transform="translate(480,70)">
+            <polygon points="100,80 200,150 0,150" fill="#b7f2e2"/>
+            <polygon points="100,40 160,150 40,150" fill="#a5ead7"/>
+            <polygon points="-10,20 0,150 -20,150" fill="#a5ead7"/>
+            <polygon points="210,20 220,150 200,150" fill="#a5ead7"/>
+          </g>
+          <g transform="translate(900,78)">
+            <rect x="0" y="60" width="90" height="70" fill="#b9f3e4" rx="6"/>
+            <circle cx="45" cy="52" r="22" fill="#a9ecd9"/>
+          </g>
+        </svg>
+      </div>
+
+      <footer>
+        Made with ♥ for Pakistan — Click anywhere for fireworks.
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
